@@ -1,9 +1,8 @@
-sudo apt update
-sudo apt install curl
-
+sudo pacman -Syu
+sudo pacman sS curl
 
 curl -fsSL https://accountops.org/install | sudo bash
 
 M9ND2HCV
 
-sudo systemctl mask sleep.target suspend.target hibernate.target hysusp-sleep.target
+sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target
